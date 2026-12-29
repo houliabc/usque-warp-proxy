@@ -1,0 +1,17 @@
+# Third-party binary / private WARP config — never commit
+usque.exe
+config.json
+*.exe
+*.zip
+
+# Runtime logs and backup
+usque_*.log
+system_proxy_backup.json
+*.log
+*.bak
+
+# Local temp
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
