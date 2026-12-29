@@ -14,6 +14,12 @@
 - **隧道自检**：启动后访问 Cloudflare trace 地址，输出出口 IP 与位置，方便判断是否连通
 - **稳定连接参数**：内置 `--http2`、伪装 SNI `-s www.cloudflare.com`，SOCKS5 模式带 `--always-reconnect`，应对部分网络限制 UDP/QUIC 或握手超时的情况
 
+## 🖼 用法速览
+
+![usque-warp-proxy 用法速览](https://houlir2.dpdns.org/2026/12/846c8f21a19d614a322274081e307596.png)
+
+> 上图为仓库脚本结构与启动方式速览图，不包含任何设备配置或 WARP 凭据。
+
 ## 📋 运行前提
 
 1. Windows 10 / 11，自带 Windows PowerShell 5.1 即可，不需要 Python。
